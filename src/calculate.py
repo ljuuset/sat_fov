@@ -1,5 +1,4 @@
 import numpy as np
-import matplotlib as plt
 
 R_E = 6371  # Earth radius in km
 
